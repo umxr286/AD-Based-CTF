@@ -1,0 +1,12 @@
+RECONNAISSANCE
+
+Commands native to the linux environment:
+'ls'
+'cd..) to change directories and source the text files needed for exploitation
+
+Below are all the tools i used:
+
+1. Nmap
+2. kurbrute
+3. gobuster
+4. xfreerdp for remote access to the DC Machine
